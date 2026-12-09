@@ -1,6 +1,6 @@
 # vGEP
 
-Python package to reconstruct spatial gene expression patterns (vGEPs) from single-cell RNA-seq data and a reference atlas, used in Leroy, van Leen et al., Cell Reports (2026).
+Python package to reconstruct spatial gene expression patterns (vGEPs) from single-cell RNA-seq data and a reference atlas, used in [Leroy, van Leen et al., Cell Reports (2026)](https://doi.org/10.1016/j.celrep.2026.118285).
 
 Adrien Leroy, Lorette Noiret. Bellaiche Lab, Institut Curie (CNRS UMR3215, Inserm U934).
 
@@ -33,7 +33,7 @@ src/vgep/
 
 ## Citation
 
-Leroy, van Leen *et al.*, *Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics*, Cell Reports (2026). Code and data: [10.5281/zenodo.19633285](https://doi.org/10.5281/zenodo.19633285)
+Leroy, van Leen *et al.*, *Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics*, Cell Reports 45:118285 (2026). [doi:10.1016/j.celrep.2026.118285](https://doi.org/10.1016/j.celrep.2026.118285). Data: [10.5281/zenodo.19633285](https://doi.org/10.5281/zenodo.19633285)
 
 ## License
 

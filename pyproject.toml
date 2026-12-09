@@ -55,6 +55,7 @@ dependencies = [
 [project.urls]
 "Homepage" = "https://github.com/BellaicheLab/vgep"
 "Bug Tracker" = "https://github.com/BellaicheLab/vgep/issues"
+"Paper" = "https://doi.org/10.1016/j.celrep.2026.118285"
 
 [project.optional-dependencies]
 dev = [
